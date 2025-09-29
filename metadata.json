@@ -1,0 +1,5 @@
+{
+  "name": "Fluentify",
+  "description": "A web application that provides daily tasks to learn various languages. It uses AI to check tasks, creates a personalized roadmap, and helps with vocabulary memorization. It also integrates with Google Calendar to send reminders for uncompleted tasks.",
+  "requestFramePermissions": []
+}
